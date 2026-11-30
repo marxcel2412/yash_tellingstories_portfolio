@@ -1,36 +1,79 @@
 | [home page](https://marxcel2412.github.io/yash_tellingstories_portfolio/) | [data viz examples](dataviz-examples) | [critique by design](critique-by-design) | [final project I](final-project-part-one) | [final project II](final-project-part-two) | [final project III](final-project-part-three) |
 
-# The final data story
-> Include a link to your final data story on Shorthand, Esri StoryMaps, etc. here. 
+# The Two Lives of an Intelligent Building
 
-Text here!
+*Final Project III · Carnegie Mellon University’s Intelligent Workplace*
 
-# Changes made since Part II
-> Include a few paragraphs that reflect on changes you made since the completion of Part II. 
+[Follow the story](#what-makes-this-workplace-smart) · [See what to do next](#what-can-you-do-with-this-finding) · [Read the design reflection](#changes-made-since-part-ii)
 
-Text here!
+[Open the companion Shorthand story](https://carnegiemellon.shorthandstories.com/the-two-lives-of-an-intelligent-building/index.html) · [Review the Part II storyboard and interview findings](final-project-part-two#interview-findings)
 
-## The audience
-> Talk about who you identified as the audience for your final data story.  Include any other information you've used that helped you narrow the focus (e.g. insights from your interviews, personas, etc.).  Note any specific adjustments you made to your final project to make it work for your audience.
+## What makes this workplace smart?
 
-Text here!
+Imagine sitting in a classroom as the sun comes out. If daylight can keep the room bright, the electric lights can dim. Carnegie Mellon’s Intelligent Workplace, a research lab and workspace above Margaret Morrison Carnegie Hall, was designed to explore ideas like this using daylight, ventilation, and controls people can adjust where they work.
 
-## Final design decisions
-> You can specifically break out your design decisions here, or include it under *Changes made since Part II* and delete this section. Talk about the design decisions you had to make along the way, and reflect on anything in particular that stands out to you that you learned working through the process.  Include any other information that helps round out your data story. 
+![Two diagrams show that when daylight brightens a room, the electric lights can dim.](assets/iw-part-ii-daylight-controls.svg)
 
-Text here!
+*Concept illustration by Yash Shah with ChatGPT assistance. Design context from [the original Intelligent Workplace design study](https://doi.org/10.1016/S0926-5805(97)00019-8) and [CMU’s daylighting experiments](https://www.aceee.org/wp-content/uploads/proceedings-1980-2020/2014/3-805.pdf).*
 
-## References
-> **You should have already included detailed references on your Shorthand story** - if so, you do not need to list them twice, unless you used additional references for specific to your writeup. Use this section to capture any additional special notes or information necessary. If there is additional information for your shorthand readers that you've placed on this page, link from Shorthand to this page. Make sure to double-check that you aren't using copyright material and that you have added / updated any citations or other content that you used to create your data story.  Make sure you have cited external sources correctly.
+## What would you expect after 6 p.m.?
 
-## AI acknowledgements
-> If you used AI to help you complete this assignment (within the parameters of the instruction and course guidelines), detail your use of AI for this assignment here.
+I expected electricity demand to fall sharply after a typical workday. Before you scroll, imagine where the line would be at 8 p.m. compared with noon.
 
-Text here!
+![The original sketch shows a sharp drop in weekday electricity demand in the evening.](assets/iw-sketch-01-daily-rhythm.png)
 
-# Final thoughts
-> You can summarize any final thoughts / reflections that don't fit well in the previous sections here.  How did it go?  What did you run out of time for, or wish you had a chance to revisit?  What were you most excited about?  Include any final reflections as you think they might help us understand your process.  If you already included such reflections elsewhere, you can delete this section. 
+*Original storyboard sketch by Yash Shah. Values are illustrative.*
 
-Text here!
+## What did the meter show?
 
+**A typical 8 p.m. weekday reading was nearly the same as noon.** In the four months of records I analyzed, median weekday demand was **9.40 kW at noon** and **9.31 kW at 8 p.m.** A kilowatt (kW) measures how quickly equipment draws electricity.
 
+![Weekday median electricity demand by hour, highlighting 9.40 kW at noon and 9.31 kW at 8 p.m.](assets/iw-part-ii-noon-evening.svg)
+
+*Chart by Yash Shah with ChatGPT assistance. Source: [Intelligent Workplace hourly meter records, December 2017 to March 2018](data/IW_hourly_Dec2017_Mar2018.csv).*
+
+Across valid weekday observations, the median was **9.26 kW during** the assumed 8 a.m. to 6 p.m. work window and **8.71 kW outside** it, about **6% lower**. I used the clock to define those windows. The records do not tell us who was in the space.
+
+## What might still be running?
+
+Look at the left edge of both plots. Even when the recorded lighting-related signal was near its lowest, the electricity meter often showed **around 8 to 9 kW**. Each dot represents one hour. Farther right means a higher lighting-related reading on the recorded scale.
+
+![Weekday and weekend scatterplots show that electricity demand often remains around 8 to 9 kW near the low end of the lighting-related signal.](assets/iw-demand-lighting.png)
+
+*Chart by Yash Shah with ChatGPT assistance. Source: [Intelligent Workplace hourly meter and building-system records](data/IW_hourly_Dec2017_Mar2018.csv).*
+
+The signal’s meaning and units still need verification. The meter reports electrical demand for everything it serves together. Identifying those circuits or pieces of equipment is the next step toward explaining the evening readings.
+
+## What can you do with this finding?
+
+![Three steps for following up on evening demand: compare noon and evening readings, identify what the meter covers, then compare equipment schedules with the evening readings.](assets/iw-part-iii-evening-workflow.svg)
+
+*Workflow illustration by Yash Shah with ChatGPT assistance. The noon and evening comparison comes from the [hourly meter records](data/IW_hourly_Dec2017_Mar2018.csv).*
+
+- **If you use a campus workspace**, take the two readings to Facilities and ask: “Which equipment does this meter cover, and what was scheduled to run at 8 p.m.?”
+- **If you operate a building**, confirm which circuits and equipment the meter serves. Compare the equipment schedules with multiple weekday evening readings. If the schedules and readings disagree, choose a system to investigate.
+- **If you design workspaces**, plan separate measurements for lighting, ventilation, and plug loads so the operations team can see which systems respond when a room’s use changes.
+
+[Find CMU Facilities Management Services](https://www.cmu.edu/fms/about/index.html)
+
+## Changes made since Part II
+
+Three classmates said the earlier explanation was too technical and asked for a familiar example and simpler charts. A reviewer familiar with the IW found the contrast between the expected drop and the measured weekday line effective. I kept that reveal and used the daylighting example to explain what “smart” can mean before asking readers to interpret the meter.
+
+My instructor asked for a story that works without the in-class presentation, clearer calls to action, and visible image credits. I added a workflow that connects the measured pattern to a concrete follow-up. Campus users are the primary audience. Facilities staff and people designing workspaces get their own action at the end.
+
+## Final thoughts
+
+The noon and evening comparison gave me a more specific question than the one I started with. My next step would be to verify what the meter serves and review equipment schedules with the team responsible for the space. That would help distinguish systems that need to stay on from systems whose schedules are worth reviewing.
+
+## References and AI acknowledgment
+
+- [Cleaned hourly data](data/IW_hourly_Dec2017_Mar2018.csv) and [data preparation and quality checks](final-project-part-one#how-i-prepared-the-hourly-data).
+- [Part II supporting charts and research notes](final-project-part-two#supporting-evidence).
+- Carnegie Mellon University, [Center for Building Performance and Diagnostics](https://www.architecture.cmu.edu/cbpd).
+- Hartkopf et al., [An integrated approach to design and engineering of intelligent buildings](https://doi.org/10.1016/S0926-5805(97)00019-8).
+- Cochran et al., [Integrated Dynamic Skylight Solutions](https://www.aceee.org/wp-content/uploads/proceedings-1980-2020/2014/3-805.pdf).
+
+I selected the case study, obtained permission to use the data, developed the original concepts, and collected reader feedback. I used ChatGPT to help analyze the hourly data, develop charts and the workflow illustration, and revise the story.
+
+[Back to the portfolio](https://marxcel2412.github.io/yash_tellingstories_portfolio/)
