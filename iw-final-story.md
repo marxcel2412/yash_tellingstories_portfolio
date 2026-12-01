@@ -1,6 +1,8 @@
-# Would You Work Here? Inside CMU’s Intelligent Workplace
+# A Living Lab: Inside Carnegie Mellon’s Intelligent Workplace
 
 *How a campus workspace became a lab for testing better places to work · By Yash Shah*
+
+[Watch the concise interactive story on Part III](final-project-part-three#interactive-shorthand-story) · [Open the Shorthand edition](https://carnegiemellon.shorthandstories.com/fe52ac42-a059-4100-88a8-1f6035579b82/index.html)
 
 ## Pick a seat by the window
 
@@ -16,13 +18,29 @@ When enough daylight reaches your page, the electric lights can dim and you can 
 
 *Concept illustration by Yash Shah with ChatGPT assistance. See [CMU’s daylighting research](https://www.aceee.org/wp-content/uploads/proceedings-1980-2020/2014/3-805.pdf).*
 
+## What the electricity meter shows across a weekday
+
+At the window seat, I’d want to know how much electricity the lights use. The meter records the combined demand of the equipment it serves. I started by looking at how that reading changed across a typical weekday.
+
+![The hourly weekday median electricity demand was 9.40 kW at noon and 9.31 kW at 8 p.m.](assets/iw-part-ii-noon-evening.svg)
+
+*Each point shows median electricity demand for that clock hour across recorded weekdays. Noon was 9.40 kW and 8 p.m. was 9.31 kW. A kilowatt measures how quickly equipment draws electricity. Chart by Yash Shah with ChatGPT assistance using CMU Intelligent Workplace controls records, December 2017–March 2018.*
+
+## About seven in ten weekdays stayed close to noon
+
+The hourly profile compares typical readings at two times of day. I then paired noon with 8 p.m. on the same weekday to see how often the pattern held. On **60 of 86 weekdays**, the 8 p.m. reading was within **1 kW** of noon.
+
+![Dot plot of 86 weekday differences between noon and 8 p.m. electricity demand. Sixty dots lie within 1 kW of zero.](assets/iw-noon-evening-weekday-dot-plot.svg)
+
+*Each dot is one weekday. Dots to the left show lower demand at 8 p.m., and dots to the right show higher demand. The shaded band marks the days within 1 kW of noon. Chart by Yash Shah with ChatGPT assistance.*
+
 ## What can two readings tell us about one room?
 
-I compared noon and 8 p.m. in one Intelligent Workplace conference room. The room’s light sensor detected light at noon on **85 of 86 weekdays** and read zero at 8 p.m. on all 86. The electricity meter often changed much less.
+The same weekdays also have light readings from one Intelligent Workplace conference room. The room’s light sensor detected light at noon on **85 of 86 weekdays** and read zero at 8 p.m. on all 86. The electricity meter often changed much less.
 
 <img width="100%" src="assets/iw-room-and-meter.svg" alt="Noon and 8 p.m. conference-room light readings. At noon the sensor detected light on 85 of 86 weekdays. At 8 p.m. it read zero on all 86. On 60 of 86 weekdays the electricity meter stayed within 1 kW of noon.">
 
-*On 60 of 86 weekdays, about seven in ten, the 8 p.m. meter reading was within 1 kW of noon. December 2017–March 2018. Graphic by Yash Shah with ChatGPT assistance.*
+*Room and meter comparison for the same 86 weekdays. December 2017–March 2018. Graphic by Yash Shah with ChatGPT assistance.*
 
 The light sensor recorded light at one spot. The electricity meter recorded the combined draw of the equipment it serves. To test whether the lights dimmed in response to daylight or used less electricity, I’d need a reading for the lights themselves.
 
