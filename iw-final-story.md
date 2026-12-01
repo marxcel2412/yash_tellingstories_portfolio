@@ -1,45 +1,44 @@
-# The Lights Can Dim. What Does the Meter See?
+# Would You Work Here? Inside CMU’s Intelligent Workplace
 
-*Inside Carnegie Mellon’s Intelligent Workplace · By Yash Shah*
+*How a campus workspace became a lab for testing better places to work · By Yash Shah*
 
-## Start in one conference room
+## Pick a seat by the window
 
-In a conference room at Carnegie Mellon, a sensor records how much light reaches one spot. The room is part of the **Intelligent Workplace**, a research lab and workspace above Margaret Morrison Carnegie Hall where researchers test how buildings can respond to changing conditions.
+Imagine you have an hour to work. You sit by the window for the daylight, but the room gets warm as the sun moves. You could move seats. What could the room itself do?
 
-Picture a desk by a window. When enough daylight reaches the page, electric lights can dim and you can still read. That’s one example of what makes a building smart.
+Above Margaret Morrison Carnegie Hall, Carnegie Mellon’s **Intelligent Workplace** is both a place people work and a place researchers test ideas for making workspaces better. They can study daylight, fresh air, and how people adjust their surroundings while the space is in use. [Carnegie Mellon’s introduction to the Intelligent Workplace](https://www.cmu.edu/homepage/innovation/2007/spring/intelligent-workplace.shtml)
+
+## One way a room can respond
+
+When enough daylight reaches your page, the electric lights can dim and you can still read. The diagram shows the idea. It gives us something specific to test: how bright the room is and how much electricity the lights draw.
 
 ![The same workspace with less daylight and with more daylight. In the brighter scene, the electric lights can dim.](assets/iw-part-ii-daylight-controls.svg)
 
-*Concept illustration by Yash Shah with ChatGPT assistance. Design context from the [original Intelligent Workplace design study](https://doi.org/10.1016/S0926-5805(97)00019-8) and [CMU daylighting research](https://www.aceee.org/wp-content/uploads/proceedings-1980-2020/2014/3-805.pdf).*
+*Concept illustration by Yash Shah with ChatGPT assistance. See [CMU’s daylighting research](https://www.aceee.org/wp-content/uploads/proceedings-1980-2020/2014/3-805.pdf).*
 
-## The meter reading fell through 2018, then rose
+## What can two readings tell us about one room?
 
-I compared the same two months, **February and March**, across seven years. The typical electricity demand rose at first, then fell **about 17% from 2015 to 2018**. It rose again in 2019.
-
-![Typical February and March electricity demand from 2013 through 2019. It peaks in 2015 at about 10.5 kW, reaches a low of 8.7 kW in 2018, and rises to 9.1 kW in 2019.](assets/iw-feb-mar-demand.svg)
-
-**How to read it.** Each dot shows the typical meter reading for February and March of that year. A kilowatt (kW) measures how quickly equipment draws electricity.
-
-*Chart by Yash Shah with ChatGPT assistance.*
-
-The meter showed a drop over several years. But what could that reading tell me about what was changing inside? I went back to the conference room and compared noon with 8 p.m.
-
-## One room’s light reading fell to zero. The meter often stayed close to noon.
-
-At noon, the sensor in the middle conference room detected light on **85 of 86 weekdays**. At 8 p.m., it read zero on **all 86**.
-
-> **About 7 in 10 weekdays**  
-> The 8 p.m. electricity meter reading was within **1 kW** of the noon reading on the same day.
+I compared noon and 8 p.m. in one Intelligent Workplace conference room. The room’s light sensor detected light at noon on **85 of 86 weekdays** and read zero at 8 p.m. on all 86. The electricity meter often changed much less.
 
 <img width="100%" src="assets/iw-room-and-meter.svg" alt="Noon and 8 p.m. conference-room light readings. At noon the sensor detected light on 85 of 86 weekdays. At 8 p.m. it read zero on all 86. On 60 of 86 weekdays the electricity meter stayed within 1 kW of noon.">
 
-*December 2017–March 2018. The meter readings were within 1 kW on 60 of 86 weekdays. The room scenes illustrate the sensor comparison. Graphic by Yash Shah with ChatGPT assistance.*
+*On 60 of 86 weekdays, about seven in ten, the 8 p.m. meter reading was within 1 kW of noon. December 2017–March 2018. Graphic by Yash Shah with ChatGPT assistance.*
 
-The light sensor tells me how much light reached one spot. The electricity meter adds up the power drawn by all the equipment it serves. To find out how much electricity the lights themselves used, I’d need a reading for the lighting circuit.
+The light sensor recorded light at one spot. The electricity meter recorded the combined draw of the equipment it serves. To test whether the lights dimmed in response to daylight or used less electricity, I’d need a reading for the lights themselves.
 
-## What else is connected to that meter?
+## Back at the window seat
 
-Back in the conference room, the light sensor tells us when light reached one spot. If we want to know how much electricity the lights used, there’s one question to ask Facilities: **Which circuits does this meter actually cover?** A meter or circuit map would show where to look for a separate lighting reading. [CMU Facilities Management Services](https://www.cmu.edu/fms/about/index.html)
+If I were testing that seat, I’d start with two questions: **Can I still see my work? How much electricity are the lights using?** The Intelligent Workplace gives researchers a place to ask both while people are actually working. For this room, my next step would be to ask Facilities whether its lights have a separate electricity reading. [CMU Facilities Management Services](https://www.cmu.edu/fms/about/index.html)
+
+## Supporting evidence
+
+### How the electricity reading changed over seven years
+
+Typical demand for February and March fell about 17% from 2015 to 2018 and rose again in 2019. Each dot shows the typical reading for those two months. Interpreting the drop as an efficiency improvement would require checking meter coverage, weather, and how the space was used.
+
+![Typical February and March electricity demand from 2013 through 2019. It peaks in 2015 at about 10.5 kW, reaches a low of 8.7 kW in 2018, and rises to 9.1 kW in 2019.](assets/iw-feb-mar-demand.svg)
+
+*Chart by Yash Shah with ChatGPT assistance. [Year-by-year summary data](data/iw-feb-mar-summary.csv).*
 
 ## Sources and method
 
