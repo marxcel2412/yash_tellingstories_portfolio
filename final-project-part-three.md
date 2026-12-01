@@ -2,7 +2,7 @@
 
 # Final Project III · Would You Work Here? Inside CMU’s Intelligent Workplace
 
-[Read the final data story](iw-final-story) · [Part I pitch](final-project-part-one) · [Part II storyboard and research](final-project-part-two)
+[Read the final data story](https://carnegiemellon.shorthandstories.com/inside-carnegie-mellons-living-lab/index.html) · [Part I pitch](final-project-part-one) · [Part II storyboard and research](final-project-part-two)
 
 ## From the first sketch to the final story
 
