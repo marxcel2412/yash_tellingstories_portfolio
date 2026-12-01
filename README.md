@@ -30,4 +30,5 @@ Outside of studio and lab, I’m usually trying a new tea, looking for a good re
 
 ## Sources and AI acknowledgment
 
-Sources, visual credits, methods, and project-specific AI disclosures appear on the individual project pages. I used ChatGPT to help organize and edit this portfolio home page.
+Sources, visual credits, methods, and project-specific AI disclosures appear on the individual project pages. 
+I used ChatGPT to help troubleshoot errors on GitHub and Shorthand.
