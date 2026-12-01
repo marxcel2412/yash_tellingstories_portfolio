@@ -2,7 +2,7 @@
 
 # Final Project III · Would You Work Here? Inside CMU’s Intelligent Workplace
 
-[Read the final data story](https://carnegiemellon.shorthandstories.com/fe52ac42-a059-4100-88a8-1f6035579b82/index.html) · [Part I pitch](final-project-part-one) · [Part II storyboard and research](final-project-part-two)
+[Open the concise Shorthand story](https://carnegiemellon.shorthandstories.com/fe52ac42-a059-4100-88a8-1f6035579b82/index.html) · [View the embedded story](#interactive-shorthand-story) · [Read the full GitHub story](iw-final-story) · [Part I pitch](final-project-part-one) · [Part II storyboard and research](final-project-part-two)
 
 ## From the first sketch to the final story
 
@@ -22,5 +22,11 @@ I learned that a reading from one spot and a total for a group of devices answer
 - [Weekday hourly comparison](assets/iw-part-ii-noon-evening.svg), [lighting scatterplot](final-project-part-two#2-compare-demand-with-a-lighting-related-reading), and [additional Part II analyses](final-project-part-two#supporting-evidence).
 - [Part II Shorthand draft](https://carnegiemellon.shorthandstories.com/the-two-lives-of-an-intelligent-building/index.html).
 - [Final story sources and method](iw-final-story#sources-and-method), including data credits and AI acknowledgment. I used ChatGPT to help process the original exports, develop charts and diagrams, and revise the story and writeup.
+
+## Interactive Shorthand story
+
+[Open the concise edition in Shorthand](https://carnegiemellon.shorthandstories.com/fe52ac42-a059-4100-88a8-1f6035579b82/index.html) · [Read the full GitHub story](iw-final-story)
+
+<script src="https://carnegiemellon.shorthandstories.com/fe52ac42-a059-4100-88a8-1f6035579b82/embed.js"></script>
 
 [Back to the portfolio](https://marxcel2412.github.io/yash_tellingstories_portfolio/)
