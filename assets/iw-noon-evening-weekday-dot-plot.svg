@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" width="720" height="430" role="img" aria-labelledby="title desc">
+<title id="title">60 of 86 weekdays were close to noon</title><desc id="desc">Each dot is one weekday. The horizontal axis is 8 p.m. electricity demand minus noon demand. The shaded band extends from minus one to plus one kilowatt and contains 60 dots.</desc>
+<rect width="720" height="430" rx="18" fill="#f4f7f5"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#203741">
+<text x="31" y="42" font-size="26" font-weight="700">60 of 86 weekdays were close to noon</text>
+<text x="31" y="70" font-size="17">Each dot compares 8 p.m. with noon on the same weekday.</text>
+<rect x="181.14999999999998" y="106" width="142" height="197" fill="#d9ede6"/>
+<text x="252.15" y="99" text-anchor="middle" fill="#086763" font-size="16" font-weight="700">Within 1 kW of noon</text>
+<path d="M252.15 106v197" stroke="#435c63" stroke-dasharray="4 4"/>
+<path d="M64 303H665" stroke="#83979a"/>
+<circle cx="92.40" cy="291.00" r="4.7" fill="#656f7c"/>
+<circle cx="104.11" cy="291.00" r="4.7" fill="#656f7c"/>
+<circle cx="116.54" cy="291.00" r="4.7" fill="#656f7c"/>
+<circle cx="118.67" cy="276.50" r="4.7" fill="#656f7c"/>
+<circle cx="130.38" cy="291.00" r="4.7" fill="#656f7c"/>
+<circle cx="160.56" cy="291.00" r="4.7" fill="#656f7c"/>
+<circle cx="165.53" cy="276.50" r="4.7" fill="#656f7c"/>
+<circle cx="167.66" cy="262.00" r="4.7" fill="#656f7c"/>
+<circle cx="171.92" cy="291.00" r="4.7" fill="#656f7c"/>
+<circle cx="188.25" cy="291.00" r="4.7" fill="#086763"/>
+<circle cx="191.09" cy="276.50" r="4.7" fill="#086763"/>
+<circle cx="193.57" cy="262.00" r="4.7" fill="#086763"/>
+<circle cx="193.57" cy="247.50" r="4.7" fill="#086763"/>
+<circle cx="193.93" cy="233.00" r="4.7" fill="#086763"/>
+<circle cx="198.90" cy="218.50" r="4.7" fill="#086763"/>
+<circle cx="199.97" cy="291.00" r="4.7" fill="#086763"/>
+<circle cx="199.97" cy="204.00" r="4.7" fill="#086763"/>
+<circle cx="200.32" cy="189.50" r="4.7" fill="#086763"/>
+<circle cx="201.38" cy="175.00" r="4.7" fill="#086763"/>
+<circle cx="202.09" cy="160.50" r="4.7" fill="#086763"/>
+<circle cx="202.81" cy="276.50" r="4.7" fill="#086763"/>
+<circle cx="207.42" cy="262.00" r="4.7" fill="#086763"/>
+<circle cx="213.81" cy="291.00" r="4.7" fill="#086763"/>
+<circle cx="215.23" cy="276.50" r="4.7" fill="#086763"/>
+<circle cx="217.36" cy="247.50" r="4.7" fill="#086763"/>
+<circle cx="219.13" cy="262.00" r="4.7" fill="#086763"/>
+<circle cx="219.49" cy="233.00" r="4.7" fill="#086763"/>
+<circle cx="219.84" cy="218.50" r="4.7" fill="#086763"/>
+<circle cx="221.62" cy="204.00" r="4.7" fill="#086763"/>
+<circle cx="223.40" cy="189.50" r="4.7" fill="#086763"/>
+<circle cx="229.43" cy="291.00" r="4.7" fill="#086763"/>
+<circle cx="231.21" cy="276.50" r="4.7" fill="#086763"/>
+<circle cx="233.33" cy="262.00" r="4.7" fill="#086763"/>
+<circle cx="237.95" cy="247.50" r="4.7" fill="#086763"/>
+<circle cx="238.31" cy="233.00" r="4.7" fill="#086763"/>
+<circle cx="241.15" cy="291.00" r="4.7" fill="#086763"/>
+<circle cx="244.34" cy="276.50" r="4.7" fill="#086763"/>
+<circle cx="245.40" cy="262.00" r="4.7" fill="#086763"/>
+<circle cx="246.47" cy="218.50" r="4.7" fill="#086763"/>
+<circle cx="246.82" cy="204.00" r="4.7" fill="#086763"/>
+<circle cx="250.02" cy="247.50" r="4.7" fill="#086763"/>
+<circle cx="251.08" cy="233.00" r="4.7" fill="#086763"/>
+<circle cx="251.08" cy="189.50" r="4.7" fill="#086763"/>
+<circle cx="252.15" cy="175.00" r="4.7" fill="#086763"/>
+<circle cx="252.15" cy="160.50" r="4.7" fill="#086763"/>
+<circle cx="252.15" cy="146.00" r="4.7" fill="#086763"/>
+<circle cx="252.15" cy="131.50" r="4.7" fill="#086763"/>
+<circle cx="252.15" cy="117.00" r="4.7" fill="#086763"/>
+<circle cx="263.51" cy="291.00" r="4.7" fill="#086763"/>
+<circle cx="267.77" cy="276.50" r="4.7" fill="#086763"/>
+<circle cx="269.19" cy="262.00" r="4.7" fill="#086763"/>
+<circle cx="270.25" cy="247.50" r="4.7" fill="#086763"/>
+<circle cx="274.51" cy="233.00" r="4.7" fill="#086763"/>
+<circle cx="275.58" cy="291.00" r="4.7" fill="#086763"/>
+<circle cx="277.00" cy="218.50" r="4.7" fill="#086763"/>
+<circle cx="279.84" cy="276.50" r="4.7" fill="#086763"/>
+<circle cx="283.75" cy="262.00" r="4.7" fill="#086763"/>
+<circle cx="284.10" cy="247.50" r="4.7" fill="#086763"/>
+<circle cx="284.46" cy="204.00" r="4.7" fill="#086763"/>
+<circle cx="286.23" cy="233.00" r="4.7" fill="#086763"/>
+<circle cx="294.75" cy="291.00" r="4.7" fill="#086763"/>
+<circle cx="295.11" cy="276.50" r="4.7" fill="#086763"/>
+<circle cx="300.43" cy="262.00" r="4.7" fill="#086763"/>
+<circle cx="302.56" cy="247.50" r="4.7" fill="#086763"/>
+<circle cx="302.56" cy="233.00" r="4.7" fill="#086763"/>
+<circle cx="308.24" cy="291.00" r="4.7" fill="#086763"/>
+<circle cx="309.31" cy="276.50" r="4.7" fill="#086763"/>
+<circle cx="315.69" cy="262.00" r="4.7" fill="#086763"/>
+<circle cx="318.18" cy="247.50" r="4.7" fill="#086763"/>
+<circle cx="328.83" cy="291.00" r="4.7" fill="#656f7c"/>
+<circle cx="332.74" cy="276.50" r="4.7" fill="#656f7c"/>
+<circle cx="351.55" cy="291.00" r="4.7" fill="#656f7c"/>
+<circle cx="371.43" cy="291.00" r="4.7" fill="#656f7c"/>
+<circle cx="396.28" cy="291.00" r="4.7" fill="#656f7c"/>
+<circle cx="397.35" cy="276.50" r="4.7" fill="#656f7c"/>
+<circle cx="427.88" cy="291.00" r="4.7" fill="#656f7c"/>
+<circle cx="429.65" cy="276.50" r="4.7" fill="#656f7c"/>
+<circle cx="432.14" cy="262.00" r="4.7" fill="#656f7c"/>
+<circle cx="433.20" cy="247.50" r="4.7" fill="#656f7c"/>
+<circle cx="433.56" cy="233.00" r="4.7" fill="#656f7c"/>
+<circle cx="441.36" cy="291.00" r="4.7" fill="#656f7c"/>
+<circle cx="456.28" cy="291.00" r="4.7" fill="#656f7c"/>
+<circle cx="471.18" cy="291.00" r="4.7" fill="#656f7c"/>
+<circle cx="479.00" cy="276.50" r="4.7" fill="#656f7c"/>
+<circle cx="493.19" cy="291.00" r="4.7" fill="#656f7c"/>
+<circle cx="635.55" cy="291.00" r="4.7" fill="#656f7c"/>
+<g text-anchor="middle" font-size="16"><path d="M110.14999999999999 303v6" stroke="#83979a"/><text x="110.14999999999999" y="331">-2</text>
+<path d="M181.14999999999998 303v6" stroke="#83979a"/><text x="181.14999999999998" y="331">-1</text>
+<path d="M252.15 303v6" stroke="#83979a"/><text x="252.15" y="331">0</text>
+<path d="M323.15 303v6" stroke="#83979a"/><text x="323.15" y="331">+1</text>
+<path d="M394.15000000000003 303v6" stroke="#83979a"/><text x="394.15000000000003" y="331">+2</text>
+<path d="M465.15000000000003 303v6" stroke="#83979a"/><text x="465.15000000000003" y="331">+3</text>
+<path d="M536.1500000000001 303v6" stroke="#83979a"/><text x="536.1500000000001" y="331">+4</text>
+<path d="M607.15 303v6" stroke="#83979a"/><text x="607.15" y="331">+5</text><text x="252.15" y="353">Same</text></g>
+<text x="65" y="353" font-size="16">Lower at 8 p.m.</text>
+<text x="665" y="353" text-anchor="end" font-size="16">Higher at 8 p.m.</text>
+<text x="365" y="381" text-anchor="middle" font-size="17" font-weight="700">Change in electricity demand from noon to 8 p.m. (kW)</text>
+<text x="31" y="408" font-size="13">Source: CMU Intelligent Workplace controls records, Dec 2017–Mar 2018.</text>
+</g></svg>
