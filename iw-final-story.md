@@ -2,7 +2,7 @@
 
 *How a campus workspace became a lab for testing better places to work · By Yash Shah*
 
-[Watch the concise interactive story on Part III](final-project-part-three#interactive-shorthand-story) · [Open the Shorthand edition](https://carnegiemellon.shorthandstories.com/fe52ac42-a059-4100-88a8-1f6035579b82/index.html)
+[Portfolio home](./) · [View the concise interactive story on Part III](final-project-part-three#interactive-shorthand-story) · [Open the Shorthand edition](https://carnegiemellon.shorthandstories.com/fe52ac42-a059-4100-88a8-1f6035579b82/index.html)
 
 ## Pick a seat by the window
 
@@ -21,6 +21,14 @@ When enough daylight reaches your page, the electric lights can dim and you can 
 ## What the electricity meter shows across a weekday
 
 At the window seat, I’d want to know how much electricity the lights use. The meter records the combined demand of the equipment it serves. I started by looking at how that reading changed across a typical weekday.
+
+### My first sketch predicted a bigger evening drop
+
+In Part I, I sketched a rise as people arrived and a drop after the workday. The sketch made that assumption visible. It gave me something to check once I plotted the recorded weekday demand.
+
+![Initial sketch showing the expected daytime rise in weekday electricity demand and a flatter weekend line.](assets/iw-sketch-01-daily-rhythm.png)
+
+*Concept sketch by Yash Shah. It illustrates the original expectation. [Part I sketches and pitch](final-project-part-one#initial-sketches-where-this-started).*
 
 ![The hourly weekday median electricity demand was 9.40 kW at noon and 9.31 kW at 8 p.m.](assets/iw-part-ii-noon-evening.svg)
 
@@ -57,6 +65,28 @@ Typical demand for February and March fell about 17% from 2015 to 2018 and rose 
 ![Typical February and March electricity demand from 2013 through 2019. It peaks in 2015 at about 10.5 kW, reaches a low of 8.7 kW in 2018, and rises to 9.1 kW in 2019.](assets/iw-feb-mar-demand.svg)
 
 *Chart by Yash Shah with ChatGPT assistance. [Year-by-year summary data](data/iw-feb-mar-summary.csv).*
+
+### Did the work-hours difference repeat each month?
+
+The noon-to-evening comparison uses two times on the same day. In Part II, I also compared hours inside and outside the assumed weekday work schedule within each month. The outside-hours median was lower in every month from December 2017 through March 2018. The size of the gap varied by month.
+
+![Monthly paired dots comparing median electricity demand during assumed weekday work hours and outside them.](assets/iw-part-ii-monthly-pairs.svg)
+
+*Work hours were defined as weekdays from 8 a.m. up to 6 p.m. in the report timestamps. This is a schedule comparison. Chart by Yash Shah with ChatGPT assistance. [Part II monthly comparison](final-project-part-two#did-the-work-hours-gap-hold-each-month).*
+
+### From one meter reading to individual systems
+
+My Part I systems sketch lined up example traces for electricity, indoor temperature, and a possible equipment state. That helped me ask which measurements would show what was happening in one room.
+
+![Concept sketch aligning illustrative traces for electricity demand, room temperature, and a possible lighting or HVAC state.](assets/iw-sketch-03-systems.png)
+
+*Concept sketch by Yash Shah. The traces are illustrative.*
+
+In Part II, I plotted the meter against a lighting-related signal. The readings tended to rise together, yet the meter often still showed around **8–9 kW** when the lighting-related reading was near its lowest. To interpret that pattern, I would need to verify the signal's units and what the meter serves. That led to the full story’s distinction between light measured in one room and the combined electricity demand measured by the meter.
+
+![Weekday and weekend scatterplots comparing electricity demand with a lighting-related reading.](assets/iw-demand-lighting.png)
+
+*Chart by Yash Shah with ChatGPT assistance. The lighting-related signal uses its recorded scale. [Part II lighting comparison](final-project-part-two#2-compare-demand-with-a-lighting-related-reading).*
 
 ## Sources and method
 
