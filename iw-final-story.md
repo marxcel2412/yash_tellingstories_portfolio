@@ -12,7 +12,7 @@ Above Margaret Morrison Carnegie Hall, Carnegie Mellon’s **Intelligent Workpla
 
 ## One way a room can respond
 
-When enough daylight reaches your page, the electric lights can dim and you can still read. The diagram shows the idea. It gives us something specific to test: how bright the room is and how much electricity the lights draw.
+When enough daylight reaches your page, the electric lights can dim and you can still read. If we wanted to use less electricity while keeping this seat comfortable, what would we measure first? The diagram points to two things to check: how much light reaches the desk and how much electricity the lights draw.
 
 ![The same workspace with less daylight and with more daylight. In the brighter scene, the electric lights can dim.](assets/iw-part-ii-daylight-controls.svg)
 
@@ -20,7 +20,7 @@ When enough daylight reaches your page, the electric lights can dim and you can 
 
 ## What the electricity meter shows across a weekday
 
-At the window seat, I’d want to know how much electricity the lights use. The meter records the combined demand of the equipment it serves. I started by looking at how that reading changed across a typical weekday.
+A light sensor measures how much light reaches one spot. An electricity meter measures how much power the equipment connected to it draws. The meter in these records combines the equipment it serves into one reading. I started with that total to see how it changed across a typical weekday.
 
 ### My first sketch predicted a bigger evening drop
 
@@ -34,9 +34,11 @@ In Part I, I sketched a rise as people arrived and a drop after the workday. The
 
 *Each point shows median electricity demand for that clock hour across recorded weekdays. Noon was 9.40 kW and 8 p.m. was 9.31 kW. A kilowatt measures how quickly equipment draws electricity. Chart by Yash Shah with ChatGPT assistance using CMU Intelligent Workplace controls records, December 2017–March 2018.*
 
+The median readings at noon and 8 p.m. were close. **Did that happen on most weekdays, or did those two medians hide bigger differences on individual days?**
+
 ## About seven in ten weekdays stayed close to noon
 
-The hourly profile compares typical readings at two times of day. I then paired noon with 8 p.m. on the same weekday to see how often the pattern held. On **60 of 86 weekdays**, the 8 p.m. reading was within **1 kW** of noon.
+I paired noon with 8 p.m. on the same weekday to see how often the pattern held. On **60 of 86 weekdays**, the 8 p.m. reading was within **1 kW** of noon. The other 26 days fell outside that band.
 
 ![Dot plot of 86 weekday differences between noon and 8 p.m. electricity demand. Sixty dots lie within 1 kW of zero.](assets/iw-noon-evening-weekday-dot-plot.svg)
 
@@ -54,7 +56,9 @@ The light sensor recorded light at one spot. The electricity meter recorded the 
 
 ## Back at the window seat
 
-If I were testing that seat, I’d start with two questions: **Can I still see my work? How much electricity are the lights using?** The Intelligent Workplace gives researchers a place to ask both while people are actually working. For this room, my next step would be to ask Facilities whether its lights have a separate electricity reading. [CMU Facilities Management Services](https://www.cmu.edu/fms/about/index.html)
+If I were testing that seat, I’d ask **whether people have enough light to work comfortably** and **how much power the lights are drawing**.
+
+**First step for Facilities:** identify what the existing meter serves and confirm whether the conference-room lights are metered separately. If a separate reading is available, compare it with light levels at the desk. That would help test whether the room can use less electricity while staying comfortable to work in. [CMU Facilities Management Services](https://www.cmu.edu/fms/about/index.html)
 
 ## Supporting evidence
 
