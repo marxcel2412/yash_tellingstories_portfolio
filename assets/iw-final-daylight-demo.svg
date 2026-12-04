@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 286" width="720" height="286" style="max-width:100%;height:auto" role="img" aria-labelledby="title desc">
+<title id="title">Daylight and dimming at a window seat</title><desc id="desc">Concept illustration. As more daylight reaches the desk, light from the electric fixture can dim.</desc>
+<rect x="0" y="0" width="720" height="286" rx="16" fill="#f6f8f6"/><g fill="#1a2e37" font-family="DejaVu Sans, sans-serif"><style>
+@keyframes day {0%,15%,100%{opacity:.18}55%,80%{opacity:1}}
+@keyframes lamp {0%,15%,100%{opacity:.92}55%,80%{opacity:.15}}
+.iw-daylight-demo[open] .day{animation:day 5s ease-in-out 1}.iw-daylight-demo[open] .lamp{animation:lamp 5s ease-in-out 1}
+@media (prefers-reduced-motion: reduce){.iw-daylight-demo[open] .day,.iw-daylight-demo[open] .lamp{animation:none}}
+</style><text x="30" y="42" font-size="27" font-weight="700">Daylight arrives. Electric lights can dim.</text><rect x="30" y="63" width="660" height="153" rx="9" fill="#fff"/><rect x="91" y="87" width="130" height="107" rx="5" fill="#dcecf0"/><path d="M156 87V194M91 140H221" fill="none" stroke="#456773" stroke-width="3" /><path class="day" d="M221 105L530 176L499 196L221 165Z" fill="#f6c36d" opacity=".75"/><path class="lamp" d="M415 110H448L501 198H363Z" fill="#f7df96" opacity=".30"/><rect x="401" y="100" width="60" height="12" rx="4" fill="#73878a"/><path d="M330 191H545M350 193V209M524 193V209" fill="none" stroke="#1a2e37" stroke-width="3" /><rect x="425" y="184" width="34" height="6" rx="2" fill="#fafaf3"/><text x="30" y="253" font-size="18" >Concept illustration of a daylight-responsive lighting control.</text></g></svg>
