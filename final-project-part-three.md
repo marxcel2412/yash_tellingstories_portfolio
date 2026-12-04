@@ -1,6 +1,6 @@
 | [Portfolio home](https://marxcel2412.github.io/yash_tellingstories_portfolio/) | [Final Project I](final-project-part-one) | [Final Project II](final-project-part-two) | [Final Project III](final-project-part-three) |
 
-# Final Project III · Would You Work Here? Inside CMU’s Intelligent Workplace
+# Final Project III · A Living Lab: Inside Carnegie Mellon’s Intelligent Workplace
 
 [Open the concise Shorthand story](https://carnegiemellon.shorthandstories.com/fe52ac42-a059-4100-88a8-1f6035579b82/index.html) · [View the embedded story](#interactive-shorthand-story) · [Read the full GitHub story](iw-final-story) · [Part I pitch](final-project-part-one) · [Part II storyboard and research](final-project-part-two)
 
@@ -15,6 +15,8 @@ For Part III, I compared the meter’s February and March readings across seven 
 My main audience is CMU students and other campus readers who use study rooms and workspaces without needing to read building-controls data. Three classmates said the earlier explanation was too technical and asked for a familiar example. Feedback across two peer-review sessions led me to open with an everyday decision: picking a seat by the window. The story introduces the Intelligent Workplace as a research lab that people use as an office, then shows one example of what can be measured there. I use the evening comparison to explain what the two readings tell us and return to the window seat at the end. [Part II interview findings](final-project-part-two#interview-findings)
 
 I learned that a reading from one spot and a total for a group of devices answer different questions. The original story focused on why demand persisted in the evening. The revised story gives readers a way to investigate that question: ask Facilities which equipment the meter covers. A facility manager can check the circuit or meter map, and a designer can think about which systems should have separate readings.
+
+In the full GitHub story, the hourly line shows the typical weekday, the paired dot plot shows how often the pattern held, and the room diagram explains what the light sensor and the electricity meter each measure. The date-ordered view in supporting evidence points to March dates worth checking against operating records. The daylight animation illustrates the lighting-control idea.
 
 ## Supporting evidence and credits
 
